@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>MineBot Addon｜配布ページ</title>
+<style>
+:root{
+  --bg:#0b0f14; --card:#121826; --accent:#4cc2ff; --text:#e6edf3; --muted:#9fb0c0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
+  background:radial-gradient(1200px 600px at 20% -10%, #12213a 0%, transparent 60%), var(--bg);
+  color:var(--text);
+}
+.container{max-width:920px; margin:auto; padding:24px}
+.card{
+  background:linear-gradient(180deg, #141b2e 0%, var(--card) 100%);
+  border:1px solid #1f2a44; border-radius:16px; padding:24px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35)
+}
+header{display:flex; gap:16px; align-items:center; flex-wrap:wrap}
+.logo{
+  width:64px; height:64px; border-radius:14px;
+  background:linear-gradient(135deg,#4cc2ff,#7cffb2);
+  display:grid; place-items:center; color:#08131f; font-weight:900
+}
+h1{margin:.2em 0}
+.badges span{
+  display:inline-block; padding:6px 10px; margin-right:6px; margin-bottom:6px;
+  border-radius:999px; background:#0e1628; border:1px solid #203055; color:var(--muted); font-size:12px
+}
+.grid{display:grid; grid-template-columns:1.2fr .8fr; gap:16px; margin-top:16px}
+@media (max-width:800px){.grid{grid-template-columns:1fr}}
+.section{padding:16px; border:1px dashed #23345c; border-radius:12px}
+h2{font-size:18px; margin:0 0 8px}
+p{line-height:1.7; color:#dbe7f3}
+ul,ol{padding-left:18px}
+.download{
+  display:flex; gap:12px; align-items:center; justify-content:space-between; flex-wrap:wrap
+}
+a.btn{
+  background:linear-gradient(135deg,#4cc2ff,#7cffb2);
+  color:#08131f; text-decoration:none; font-weight:800;
+  padding:14px 18px; border-radius:12px; border:none; cursor:pointer
+}
+a.discord{
+  display:inline-block; background:#7289da;
+  padding:10px 14px; border-radius:8px; color:white;
+  text-decoration:none; font-weight:bold; margin-top:6px
+}
+small{color:var(--muted)}
+footer{margin-top:16px; text-align:center; color:var(--muted); font-size:12px}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="card">
+    <header>
+      <div class="logo">MB</div>
+      <div>
+        <h1>MineBot Addon</h1>
+        <div class="badges">
+          <span>Minecraft 統合版</span>
+          <span>無料配布</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="section">
+        <h2>概要</h2>
+        <p>
+          MineBot は、統合版で動作する自作アドオンです。<br>
+          ダウンロード後、そのまま導入できます。
+        </p>
+        <ul>
+          <li>対応：Minecraft 統合版</li>
+          <li>スマホ・PC対応</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>ダウンロード</h2>
+        <div class="download">
+          <div>
+            <p><b>最新版</b></p>
+            <small>※ iOSはSafari推奨</small>
+          </div>
+          <a class="btn" href="MineBot.mcaddon" download>⬇ ダウンロード</a>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>導入方法</h2>
+        <ol>
+          <li>ダウンロード</li>
+          <li>タップしてMinecraftを起動</li>
+          <li>ワールド設定で有効化</li>
+        </ol>
+      </div>
+
+      <div class="section">
+        <h2>連絡・サポート</h2>
+        <p>Minecraftや配布に関する質問・報告は、以下の Discord へ 👇</p>
+        <a class="discord" href="https://discord.gg/qRuwDcKFh" target="_blank">Discord サーバーに参加する</a>
+      </div>
+    </div>
+
+    <footer>
+      © MineBot
+    </footer>
+  </div>
+</div>
+</body>
+</html>
